@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>حریم خصوصی و معرفی نرم‌افزارهای Amyx.dev | Privacy Policy</title>
+  <title>حریم خصوصی نرم‌افزارهای Amyx.dev | Privacy Policy</title>
   <style>
     :root {
       --primary: #0f4c81;
@@ -18,6 +18,7 @@
       --soft-bg: #f8fafc;
     }
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
       font-family: Tahoma, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
       background-color: var(--bg);
@@ -27,8 +28,8 @@
       line-height: 1.85;
     }
     .container {
-      max-width: 900px;
-      margin: 12px auto;
+      max-width: 960px;
+      margin: 10px auto;
       background: var(--card);
       border-radius: 16px;
       box-shadow: 0 4px 20px rgba(15, 76, 129, 0.08);
@@ -36,9 +37,9 @@
       overflow: hidden;
     }
     .header-banner {
-      background: linear-gradient(135deg, #0f4c81 0%, #0284c7 100%);
+      background: linear-gradient(135deg, #0b3b66 0%, #0284c7 100%);
       color: #ffffff;
-      padding: 30px 32px;
+      padding: 30px 28px;
       text-align: center;
     }
     .header-banner h1 {
@@ -51,19 +52,26 @@
       opacity: 0.94;
       font-size: 14px;
     }
-    .lang-jump {
-      display: inline-block;
+    .header-actions {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
       margin-top: 16px;
+    }
+    .header-btn {
+      display: inline-block;
       padding: 7px 16px;
       background: rgba(255, 255, 255, 0.18);
       color: #ffffff;
       text-decoration: none;
-      border-radius: 20px;
+      border-radius: 22px;
       font-size: 13px;
+      font-weight: bold;
       border: 1px solid rgba(255, 255, 255, 0.35);
       transition: background 0.2s;
     }
-    .lang-jump:hover {
+    .header-btn:hover {
       background: rgba(255, 255, 255, 0.30);
     }
     .content {
@@ -73,13 +81,14 @@
     .ltr { direction: ltr; text-align: left; }
     h2 {
       color: var(--primary);
-      font-size: 19px;
-      margin-top: 28px;
+      font-size: 18.5px;
+      margin-top: 24px;
       margin-bottom: 10px;
     }
     p {
       margin: 8px 0 12px 0;
       color: var(--text);
+      font-size: 14.5px;
     }
     .badge {
       display: inline-block;
@@ -89,13 +98,13 @@
       border-radius: 20px;
       font-size: 13px;
       font-weight: bold;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
     .apps-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
       gap: 12px;
-      margin: 14px 0 24px 0;
+      margin: 14px 0 22px 0;
     }
     .app-card {
       background: var(--soft-bg);
@@ -113,62 +122,21 @@
       font-size: 12.5px;
       color: var(--muted);
     }
-
-    /* باکس ویژه معرفی نرم‌افزار Business */
-    .spotlight-box {
-      background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
-      border: 1px solid #cbd5e1;
-      border-right: 5px solid var(--accent);
-      border-radius: 12px;
-      padding: 22px 24px;
-      margin: 24px 0;
-    }
-    .spotlight-header {
-      margin-bottom: 14px;
-    }
-    .spotlight-title {
-      color: var(--primary);
-      font-size: 18px;
-      font-weight: bold;
-      margin: 0 0 4px 0;
-    }
-    .spotlight-subtitle {
-      color: var(--accent);
-      font-size: 14px;
-      font-weight: bold;
-      margin: 0 0 6px 0;
-    }
-    .spotlight-tagline {
-      display: inline-block;
-      background: #e0f2fe;
-      color: #0369a1;
-      padding: 3px 10px;
-      border-radius: 6px;
-      font-size: 12.5px;
-      font-weight: bold;
-    }
-    .features-grid {
+    .policy-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 10px;
-      margin-top: 14px;
+      gap: 14px;
+      margin: 18px 0;
     }
-    .feature-item {
-      background: #ffffff;
+    .policy-card {
+      background: var(--soft-bg);
       border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 10px 12px;
-      font-size: 13px;
-      line-height: 1.7;
+      border-radius: 12px;
+      padding: 16px 18px;
     }
-    .feature-item strong {
-      color: var(--primary);
-    }
-
-    hr.divider {
-      border: none;
-      border-top: 2px dashed var(--border);
-      margin: 42px 0;
+    .policy-card h2 {
+      margin-top: 0;
+      font-size: 16.5px;
     }
     .contact-grid {
       display: grid;
@@ -194,13 +162,111 @@
       background: #e0f2fe;
       border-color: var(--accent);
     }
+
+    /* باکس معرفی نرم‌افزار Business بعد از بند ۵ */
+    .spotlight-box {
+      background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+      border: 1px solid #cbd5e1;
+      border-right: 5px solid var(--accent);
+      border-radius: 14px;
+      padding: 24px 26px;
+      margin: 34px 0 10px 0;
+    }
+    .spotlight-subtitle {
+      color: var(--accent);
+      font-size: 14px;
+      font-weight: bold;
+      margin: 0 0 6px 0;
+    }
+    .spotlight-title {
+      color: var(--primary);
+      font-size: 19px;
+      font-weight: bold;
+      margin: 0 0 8px 0;
+    }
+    .spotlight-tagline {
+      display: inline-block;
+      background: #e0f2fe;
+      color: #0369a1;
+      padding: 4px 12px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .feature-item {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 11px 13px;
+      font-size: 13px;
+      line-height: 1.7;
+    }
+    .feature-item strong {
+      color: var(--primary);
+    }
+    .spotlight-actions {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px dashed #cbd5e1;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .btn-spotlight-primary {
+      background: linear-gradient(135deg, #0f4c81 0%, #0284c7 100%);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: bold;
+      display: inline-block;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+    .btn-spotlight-primary:hover {
+      opacity: 0.94;
+      transform: translateY(-1px);
+    }
+    .btn-spotlight-secondary {
+      background: #ffffff;
+      color: var(--primary);
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: bold;
+      border: 1px solid #cbd5e1;
+      display: inline-block;
+      transition: background 0.2s, border-color 0.2s;
+    }
+    .btn-spotlight-secondary:hover {
+      background: #e0f2fe;
+      border-color: var(--accent);
+    }
+
+    hr.divider {
+      border: none;
+      border-top: 2px dashed var(--border);
+      margin: 40px 0;
+    }
     .footer {
       text-align: center;
-      padding: 16px;
+      padding: 18px;
       background: var(--soft-bg);
       border-top: 1px solid var(--border);
       font-size: 12.5px;
       color: var(--muted);
+    }
+    .footer a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: bold;
     }
     @media (max-width: 600px) {
       .content { padding: 18px; }
@@ -213,19 +279,22 @@
   <div class="container">
 
     <div class="header-banner">
-      <h1>Amyx.dev — حریم خصوصی و معرفی نرم‌افزارها</h1>
-      <p>Senior Enterprise Developer | Privacy Policy &amp; Software Suite (Windows &amp; Android)</p>
-      <a href="#english-policy" class="lang-jump">View English Privacy Policy ↓</a>
+      <h1>سیاست حریم خصوصی نرم‌افزارهای Amyx.dev</h1>
+      <p>Official Privacy Policy — Windows &amp; Android Software Suite</p>
+      <div class="header-actions">
+        <a href="https://amyxdev.github.io/" class="header-btn">🏠 ورود به سایت رسمی محصولات Amyx.dev</a>
+        <a href="#english-policy" class="header-btn">View English Policy ↓</a>
+      </div>
     </div>
 
     <div class="content">
 
-      <!-- ==================== بخش فارسی (اول) ==================== -->
+      <!-- ==================== بخش فارسی (بند ۱ تا ۵ کامل) ==================== -->
       <div class="rtl">
         <span class="badge">سیاست حریم خصوصی رسمی • برند Amyx.dev</span>
         <h2>۱. نرم‌افزارهای تحت پوشش</h2>
         <p>
-          این سند حریم خصوصی مربوط به تمامی نرم‌افزارهای رسمی تولیدشده توسط <strong>Amyx.dev</strong> در دو بستر <strong>ویندوز</strong> و <strong>اندروید</strong> است:
+          این سند حریم خصوصی مربوط به تمامی نرم‌افزارهای رسمی تولیدشده توسط <strong>Amyx.dev</strong> در بسترهای <strong>ویندوز</strong> و <strong>اندروید</strong> است:
         </p>
 
         <div class="apps-grid">
@@ -234,30 +303,62 @@
             <span>Smart Business Management • نسخه ویندوز</span>
           </div>
           <div class="app-card">
-            <strong>مدیریت تنخواه (MyTankhah)</strong>
-            <span>مدیریت تنخواه و هزینه‌ها • نسخه اندروید و ویندوز</span>
-          </div>
-          <div class="app-card">
             <strong>مدیریت هتل و اقامتگاه</strong>
             <span>پذیرش، رزرواسیون و CRM • نسخه ویندوز</span>
           </div>
           <div class="app-card">
-            <strong>ماشین‌حساب (Calculator)</strong>
-            <span>ابزار محاسباتی • نسخه ویندوز</span>
+            <strong>مدیریت تنخواه (MyTankhah)</strong>
+            <span>مدیریت تنخواه و هزینه‌ها • نسخه اندروید و ویندوز</span>
+          </div>
+          <div class="app-card">
+            <strong>ماشین‌حساب هوشمند</strong>
+            <span>ابزار محاسباتی مالی • نسخه ویندوز</span>
           </div>
         </div>
 
-        <!-- معرفی تخصصی نرم‌افزار Business -->
-        <div class="spotlight-box">
-          <div class="spotlight-header">
-            <div class="spotlight-subtitle" dir="ltr" style="text-align: right;">Business | Smart Business Management</div>
-            <h3 class="spotlight-title">نرم‌افزار مدیریت کسب‌وکار Business</h3>
-            <span class="spotlight-tagline">از فروشگاه حضوری تا دنیای فروش آنلاین؛ همه‌چیز تحت مدیریت Business</span>
+        <div class="policy-grid">
+          <div class="policy-card">
+            <h2>۲. عدم جمع‌آوری اطلاعات (آفلاین)</h2>
+            <p>
+              تمامی نرم‌افزارهای <strong>Amyx.dev</strong> با اولویت کامل حفظ حریم خصوصی طراحی شده‌اند. ما هیچ‌گونه اطلاعات شخصی، مالی، اسناد حسابداری، اطلاعات مشتریان، مهمانان یا آمار استفاده شما را جمع‌آوری نمی‌کنیم، به سرورهای خود منتقل نمی‌کنیم و هیچ‌گونه ردیاب تبلیغاتی یا تحلیلی در برنامه‌ها وجود ندارد.
+            </p>
           </div>
 
-          <p>
+          <div class="policy-card">
+            <h2>۳. دیتابیس محلی و بکاپ</h2>
+            <p>
+              تمامی اطلاعات، فاکتورها، رزروها، اسناد مالی و تنظیمات صرفاً در حافظه داخلی دستگاه خود شما ذخیره می‌شوند. ساخت خروجی‌های PDF، اکسل، چاپ لیبل‌ها و همچنین تهیه بکاپ خودکار یا دستی و بازیابی آن، فقط در داخل سیستم خود شما انجام می‌گیرد.
+            </p>
+          </div>
+
+          <div class="policy-card">
+            <h2>۴. مجوزهای سیستمی و پیامک</h2>
+            <p>
+              <strong>قفل اثر انگشت (اندروید):</strong> در صورت فعال‌سازی در برنامه مدیریت تنخواه، صرفاً از سیستم امنیتی داخلی اندروید استفاده می‌شود و هیچ دسترسی به داده‌های بیومتریک شما وجود ندارد.<br>
+              <strong>پنل پیامک اختیاری (کسب‌وکار و هتل):</strong> در صورت وارد کردن اطلاعات پنل پیامک اختصاصی خودتان، ارتباط مستقیماً بین سیستم شما و سرویس‌دهنده پیامک خودتان برقرار می‌شود و Amyx.dev هیچ دسترسی به آن ندارد.
+            </p>
+          </div>
+        </div>
+
+        <h2>۵. ارتباط با ما و کانال‌های رسمی</h2>
+        <p>برای دریافت آخرین نسخه‌ها، آموزش‌ها و پشتیبانی نرم‌افزارهای <strong>Amyx.dev</strong> از طریق راه‌های رسمی زیر با ما در ارتباط باشید:</p>
+        <div class="contact-grid">
+          <a class="contact-item" href="mailto:Amyx.dev@gmail.com" dir="ltr">📧 Amyx.dev@gmail.com</a>
+          <a class="contact-item" href="https://t.me/Amyxdev" target="_blank" rel="noopener noreferrer" dir="ltr">✈️ t.me/Amyxdev</a>
+          <a class="contact-item" href="https://t.me/Amyx_Admin" target="_blank" rel="noopener noreferrer" dir="ltr">👤 @Amyx_Admin</a>
+          <a class="contact-item" href="https://www.youtube.com/@Amyx_dev" target="_blank" rel="noopener noreferrer" dir="ltr">▶️ youtube.com/@Amyx_dev</a>
+          <a class="contact-item" href="https://www.instagram.com/amyx.dev" target="_blank" rel="noopener noreferrer" dir="ltr">📸 instagram.com/amyx.dev</a>
+        </div>
+
+        <!-- ==================== باکس معرفی Business بعد از بند ۵ ==================== -->
+        <div class="spotlight-box">
+          <div class="spotlight-subtitle" dir="ltr" style="text-align: right;">Business | Smart Business Management</div>
+          <h3 class="spotlight-title">نرم‌افزار مدیریت کسب‌وکار Business</h3>
+          <span class="spotlight-tagline">از فروشگاه حضوری تا دنیای فروش آنلاین؛ همه‌چیز تحت مدیریت Business</span>
+
+          <p style="margin-top: 14px;">
             <strong>معرفی مختصر و جامع نرم‌افزار Business:</strong><br>
-            نرم‌افزار مدیریت کسب‌وکار (Business) یک دستیار همه‌فن‌حریف برای مدیریت یکپارچه فروش حضوری، ارسال‌های پستی/آنلاین، خدمات و تعمیرات و امور مالی کسب‌وکارهای کوچک و متوسط است. محیط کاربری ساده، فارسی و کاملاً ساختارمند برنامه باعث می‌شود هر کاربری حتی بدون دانش حسابداری بتواند خیلی سریع با آن ارتباط برقرار کند.
+            نرم‌افزار مدیریت کسب‌وکار (Business) یک دستیار همه‌فن‌حریف برای مدیریت یکپارچه فروش حضوری، ارسال‌های پستی/آنلاین، خدمات و تعمیرات و امور مالی عموم کسب‌وکارهای کوچک و متوسط است. محیط کاربری ساده، فارسی و کاملاً ساختارمند برنامه باعث می‌شود هر کاربری حتی بدون دانش حسابداری بتواند خیلی سریع با آن ارتباط برقرار کند و تمام نیازهای کسب‌وکارش را پوشش دهد.
           </p>
 
           <p style="margin-bottom: 6px;"><strong>مهم‌ترین قابلیت‌های نرم‌افزار در یک نگاه:</strong></p>
@@ -277,102 +378,73 @@
             <div class="feature-item"><strong>🔐 مدیریت کاربران:</strong> تعریف کاربران متعدد با نقش مدیر ارشد یا کاربر عادی، تعیین دسترسی مجزا برای هر فرم و تولید ۸ کد بازیابی رمز مدیر.</div>
             <div class="feature-item"><strong>⚙️ تنظیمات:</strong> پیکربندی متمرکز ۷ پنل شامل بکاپ خودکار هنگام خروج (تا ۳۰ نسخه آخر)، واحدهای پولی و شمارش، انبارها و دسته‌بندی‌ها، چاپ فاکتور و قبض و اتصال پنل پیامک.</div>
           </div>
-        </div>
 
-        <h2>۲. عدم جمع‌آوری اطلاعات و عملکرد محلی (آفلاین)</h2>
-        <p>
-          تمامی نرم‌افزارهای <strong>Amyx.dev</strong> با اولویت کامل حفظ حریم خصوصی طراحی شده‌اند.
-          ما هیچ‌گونه اطلاعات شخصی، مالی، اسناد حسابداری، اطلاعات مشتریان، مهمانان یا آمار استفاده شما را جمع‌آوری نمی‌کنیم، به سرورهای خود منتقل نمی‌کنیم و هیچ‌گونه ردیاب تبلیغاتی یا تحلیلی در برنامه‌ها وجود ندارد.
-        </p>
-
-        <h2>۳. دیتابیس محلی، فایل‌های خروجی و بکاپ</h2>
-        <p>
-          تمامی اطلاعات، فاکتورها، رزروها، اسناد مالی و تنظیمات صرفاً در حافظه داخلی دستگاه خود شما ذخیره می‌شوند.
-          ساخت خروجی‌های PDF، اکسل، چاپ لیبل‌ها و همچنین تهیه بکاپ خودکار یا دستی و بازیابی آن، فقط در داخل سیستم خود شما انجام می‌گیرد.
-        </p>
-
-        <h2>۴. مجوزهای سیستمی و سرویس‌های اختیاری</h2>
-        <p>
-          <strong>قفل اثر انگشت و رمز گوشی (اندروید):</strong> در صورت فعال‌سازی، برنامه صرفاً از سیستم امنیتی داخلی اندروید استفاده می‌کند و هیچ دسترسی به داده‌های بیومتریک شما ندارد.
-        </p>
-        <p>
-          <strong>پنل پیامک اختیاری (نسخه‌های ویندوز کسب‌وکار و هتل):</strong> در صورتی که خودتان اطلاعات پنل پیامک اختصاصی خود را در تنظیمات وارد کنید، ارتباط صرفاً بین کامپیوتر شما و سرویس‌دهنده پیامک خودتان برقرار می‌شود و تیم Amyx.dev هیچ دسترسی به کلیدها یا پیامک‌های شما ندارد.
-        </p>
-
-        <h2>۵. ارتباط با ما و کانال‌های رسمی</h2>
-        <p>برای دریافت آخرین نسخه‌ها، آموزش‌ها و پشتیبانی نرم‌افزارهای <strong>Amyx.dev</strong> از طریق راه‌های رسمی زیر با ما در ارتباط باشید:</p>
-        <div class="contact-grid">
-          <a class="contact-item" href="mailto:Amyx.dev@gmail.com" dir="ltr">📧 Amyx.dev@gmail.com</a>
-          <a class="contact-item" href="https://t.me/Amyxdev" target="_blank" rel="noopener noreferrer" dir="ltr">✈️ t.me/Amyxdev</a>
-          <a class="contact-item" href="https://www.youtube.com/@Amyx_dev" target="_blank" rel="noopener noreferrer" dir="ltr">▶️ youtube.com/@Amyx_dev</a>
-          <a class="contact-item" href="https://www.instagram.com/amyx.dev" target="_blank" rel="noopener noreferrer" dir="ltr">📸 instagram.com/amyx.dev</a>
+          <div class="spotlight-actions">
+            <a href="https://amyxdev.github.io/business.html" target="_blank" rel="noopener noreferrer" class="btn-spotlight-primary">مشاهده تصاویر و صفحه اختصاصی Business ←</a>
+            <a href="https://amyxdev.github.io/" target="_blank" rel="noopener noreferrer" class="btn-spotlight-secondary">ورود به سایت اصلی و دیدن همه نرم‌افزارها</a>
+          </div>
         </div>
       </div>
 
       <hr class="divider" id="english-policy">
 
-      <!-- ==================== ENGLISH SECTION (دوم) ==================== -->
+      <!-- ==================== بخش انگلیسی ==================== -->
       <div class="ltr">
         <span class="badge">Official Privacy Policy • Local-First Software</span>
         <h2>1. Covered Applications</h2>
         <p>
-          This Privacy Policy applies to all official applications developed and published by <strong>Amyx.dev</strong> across <strong>Windows</strong> and <strong>Android</strong> platforms, including:
+          This Privacy Policy applies to all official applications developed and published by <strong>Amyx.dev</strong> across <strong>Windows</strong> and <strong>Android</strong> platforms:
         </p>
 
         <div class="apps-grid">
           <div class="app-card">
             <strong>Business | Smart Business Management</strong>
-            <span>Invoicing, Inventory, Services, Checks &amp; Accounting • Windows</span>
+            <span>Invoicing, Inventory, Services, Sayadi Checks &amp; 14 Financial Reports • Windows</span>
+          </div>
+          <div class="app-card">
+            <strong>Amyx Hotel &amp; Residence Manager</strong>
+            <span>Reservations, Walk-in Check-in, Room Map &amp; CRM • Windows</span>
           </div>
           <div class="app-card">
             <strong>MyTankhah (مدیریت تنخواه)</strong>
             <span>Petty-Cash &amp; Expense Manager • Android &amp; Windows</span>
           </div>
           <div class="app-card">
-            <strong>Amyx Hotel Manager</strong>
-            <span>Hotel, Reservations &amp; CRM • Windows</span>
-          </div>
-          <div class="app-card">
-            <strong>Amyx Calculator</strong>
-            <span>Smart Utility Calculator • Android &amp; Windows</span>
+            <strong>Amyx Smart Calculator</strong>
+            <span>Financial BODMAS Calculator • Windows</span>
           </div>
         </div>
 
-        <p>
-          <strong>About Business | Smart Business Management:</strong><br>
-          A comprehensive, easy-to-use desktop suite for small and medium businesses combining in-store sales, online/postal shipments, repair &amp; service tickets, multi-warehouse inventory, Sayadi check tracking, 14 financial reports, fiscal year management, role-based user access, automatic exit backups (up to 30 snapshots), and optional SMS notifications.
-        </p>
+        <div class="policy-grid">
+          <div class="policy-card">
+            <h2>2. Zero Data Collection</h2>
+            <p>
+              All applications created by <strong>Amyx.dev</strong> operate with a strict local-first privacy architecture. We do <strong>not</strong> collect, monitor, sell, or transmit your personal, financial, customer, guest, or usage data to any external Amyx.dev servers or third-party analytics/advertising networks.
+            </p>
+          </div>
 
-        <h2>2. Zero Data Collection &amp; Offline Operation</h2>
-        <p>
-          All applications created by <strong>Amyx.dev</strong> operate with a strict local-first privacy architecture.
-          We do <strong>not</strong> collect, monitor, harvest, sell, or transmit your personal, financial, customer, guest, or usage data to any Amyx.dev servers or third-party analytics/advertising networks.
-        </p>
+          <div class="policy-card">
+            <h2>3. Local Storage &amp; Backups</h2>
+            <p>
+              All records, invoices, reservations, financial ledgers, and preferences are stored exclusively in local storage on your own device. Generating reports (PDF, Excel, or labels) and creating or restoring backups occur locally and strictly upon your action.
+            </p>
+          </div>
 
-        <h2>3. Local Database, Exports &amp; Backups</h2>
-        <p>
-          All records, invoices, reservations, financial ledgers, and preferences are stored exclusively in local storage on your own device.
-          Generating reports (such as PDF, Excel, or barcode/address labels) and creating or restoring backups occur locally and strictly upon your action.
-        </p>
+          <div class="policy-card">
+            <h2>4. Permissions &amp; Integrations</h2>
+            <p>
+              <strong>Biometric Lock (Android):</strong> Uses Android's native biometric/PIN API locally; Amyx.dev never accesses biometric data.<br>
+              <strong>Optional SMS Gateway (Windows):</strong> If you configure your own SMS panel, credentials and messages communicate directly between your device and your SMS provider without Amyx.dev access.
+            </p>
+          </div>
+        </div>
 
-        <h2>4. Device Permissions &amp; Optional Integrations</h2>
-        <p>
-          <strong>Biometric / Device Lock (Android):</strong> When enabled, apps use Android's native biometric/PIN API solely to unlock the app locally. Amyx.dev never reads or stores biometric data.
-        </p>
-        <p>
-          <strong>Optional SMS Gateway (Windows Business &amp; Hotel Apps):</strong> If you choose to configure your own third-party SMS panel inside our desktop software, your credentials and messages are sent directly between your device and your chosen SMS provider. Amyx.dev has no access to those credentials or messages.
-        </p>
-
-        <h2>5. Policy Updates</h2>
-        <p>
-          We may update this Privacy Policy whenever new applications or features are released. Any updates will always be published on this official page. (Last updated: 2026)
-        </p>
-
-        <h2>6. Contact &amp; Official Channels</h2>
-        <p>For support, updates, or questions regarding any <strong>Amyx.dev</strong> product, reach us through our official channels:</p>
+        <h2>5. Updates &amp; Official Contact</h2>
+        <p>We may update this Privacy Policy as new applications or features are released. (Last updated: 2026) — Reach us via:</p>
         <div class="contact-grid">
           <a class="contact-item" href="mailto:Amyx.dev@gmail.com">📧 Amyx.dev@gmail.com</a>
           <a class="contact-item" href="https://t.me/Amyxdev" target="_blank" rel="noopener noreferrer">✈️ Telegram: t.me/Amyxdev</a>
+          <a class="contact-item" href="https://t.me/Amyx_Admin" target="_blank" rel="noopener noreferrer">👤 Admin: @Amyx_Admin</a>
           <a class="contact-item" href="https://www.youtube.com/@Amyx_dev" target="_blank" rel="noopener noreferrer">▶️ YouTube: @Amyx_dev</a>
           <a class="contact-item" href="https://www.instagram.com/amyx.dev" target="_blank" rel="noopener noreferrer">📸 Instagram: @amyx.dev</a>
         </div>
@@ -381,7 +453,8 @@
     </div>
 
     <div class="footer">
-      © 2026 Amyx.dev — All Rights Reserved
+      © 2026 <strong>Amyx.dev</strong> — All Rights Reserved |
+      <a href="https://amyxdev.github.io/">Official Website</a>
     </div>
 
   </div>
